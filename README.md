@@ -41,8 +41,8 @@
 </h3>
 
 <div align="center">
-  <img src="./assets/github-overview.svg?cache_bust=51533063222-1-7064ad03efe69d22ea9dca04962be4939db07f2e" width="49%" alt="aerizuu GitHub overview" />
-  <img src="./assets/github-languages.svg?cache_bust=51533063222-1-7064ad03efe69d22ea9dca04962be4939db07f2e" width="49%" alt="Most used languages calculated by file size" />
+  <img src="./assets/github-overview.svg?cache_bust=51747612952-1-82a51f741788e8f76c5a0f5decc1c2e357f9afa8" width="49%" alt="aerizuu GitHub overview" />
+  <img src="./assets/github-languages.svg?cache_bust=51747612952-1-82a51f741788e8f76c5a0f5decc1c2e357f9afa8" width="49%" alt="Most used languages calculated by file size" />
 
   <br/><br/>
 </div>
@@ -50,7 +50,7 @@
 ---
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/aerizuu/aerizuu/output/github-contribution-grid-snake.svg?cache_bust=51533063222-1-7064ad03efe69d22ea9dca04962be4939db07f2e" alt="snake animation" />
+  <img src="https://raw.githubusercontent.com/aerizuu/aerizuu/output/github-contribution-grid-snake.svg?cache_bust=51747612952-1-82a51f741788e8f76c5a0f5decc1c2e357f9afa8" alt="snake animation" />
 </p>
 
 ---

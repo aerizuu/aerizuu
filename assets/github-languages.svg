@@ -32,106 +32,106 @@
     </clipPath>
     <rect x="24" y="64" width="412" height="12" rx="6" fill="#eaeef2" />
     <g clip-path="url(#language-progress-clip)">
-      <rect x="24" y="64" width="93" height="12" fill="#3178c6">
-        <animate attributeName="width" values="0;93" begin="1.05s" dur=".65s" fill="freeze" />
-      </rect><rect x="117" y="64" width="90" height="12" fill="#000080">
-        <animate attributeName="width" values="0;90" begin="1.09s" dur=".65s" fill="freeze" />
-      </rect><rect x="207" y="64" width="81" height="12" fill="#3572A5">
-        <animate attributeName="width" values="0;81" begin="1.13s" dur=".65s" fill="freeze" />
-      </rect><rect x="288" y="64" width="43" height="12" fill="#f1e05a">
-        <animate attributeName="width" values="0;43" begin="1.17s" dur=".65s" fill="freeze" />
-      </rect><rect x="331" y="64" width="27" height="12" fill="#e34c26">
-        <animate attributeName="width" values="0;27" begin="1.21s" dur=".65s" fill="freeze" />
-      </rect><rect x="358" y="64" width="24" height="12" fill="#663399">
-        <animate attributeName="width" values="0;24" begin="1.25s" dur=".65s" fill="freeze" />
-      </rect><rect x="382" y="64" width="22" height="12" fill="#4F5D95">
-        <animate attributeName="width" values="0;22" begin="1.29s" dur=".65s" fill="freeze" />
-      </rect><rect x="404" y="64" width="10" height="12" fill="#00ADD8">
-        <animate attributeName="width" values="0;10" begin="1.33s" dur=".65s" fill="freeze" />
-      </rect><rect x="414" y="64" width="8" height="12" fill="#dea584">
-        <animate attributeName="width" values="0;8" begin="1.37s" dur=".65s" fill="freeze" />
-      </rect><rect x="422" y="64" width="5" height="12" fill="#012456">
-        <animate attributeName="width" values="0;5" begin="1.41s" dur=".65s" fill="freeze" />
-      </rect><rect x="427" y="64" width="3" height="12" fill="#A97BFF">
-        <animate attributeName="width" values="0;3" begin="1.45s" dur=".65s" fill="freeze" />
-      </rect><rect x="430" y="64" width="6" height="12" fill="#238636">
-        <animate attributeName="width" values="0;6" begin="1.49s" dur=".65s" fill="freeze" />
+      <rect x="24" y="64" width="193" height="12" fill="#dea584">
+        <animate attributeName="width" values="0;193" begin="1.05s" dur=".65s" fill="freeze" />
+      </rect><rect x="217" y="64" width="172" height="12" fill="#2ea043">
+        <animate attributeName="width" values="0;172" begin="1.09s" dur=".65s" fill="freeze" />
+      </rect><rect x="389" y="64" width="22" height="12" fill="#3178c6">
+        <animate attributeName="width" values="0;22" begin="1.13s" dur=".65s" fill="freeze" />
+      </rect><rect x="411" y="64" width="5" height="12" fill="#3572A5">
+        <animate attributeName="width" values="0;5" begin="1.17s" dur=".65s" fill="freeze" />
+      </rect><rect x="416" y="64" width="5" height="12" fill="#f1e05a">
+        <animate attributeName="width" values="0;5" begin="1.21s" dur=".65s" fill="freeze" />
+      </rect><rect x="421" y="64" width="4" height="12" fill="#000080">
+        <animate attributeName="width" values="0;4" begin="1.25s" dur=".65s" fill="freeze" />
+      </rect><rect x="425" y="64" width="4" height="12" fill="#f34b7d">
+        <animate attributeName="width" values="0;4" begin="1.29s" dur=".65s" fill="freeze" />
+      </rect><rect x="429" y="64" width="2" height="12" fill="#663399">
+        <animate attributeName="width" values="0;2" begin="1.33s" dur=".65s" fill="freeze" />
+      </rect><rect x="431" y="64" width="1" height="12" fill="#e34c26">
+        <animate attributeName="width" values="0;1" begin="1.37s" dur=".65s" fill="freeze" />
+      </rect><rect x="432" y="64" width="1" height="12" fill="#012456">
+        <animate attributeName="width" values="0;1" begin="1.41s" dur=".65s" fill="freeze" />
+      </rect><rect x="433" y="64" width="1" height="12" fill="#4F5D95">
+        <animate attributeName="width" values="0;1" begin="1.45s" dur=".65s" fill="freeze" />
+      </rect><rect x="434" y="64" width="2" height="12" fill="#00ADD8">
+        <animate attributeName="width" values="0;2" begin="1.49s" dur=".65s" fill="freeze" />
       </rect>
     </g>
     
     <g transform="translate(24 104)" opacity="0">
       <animate attributeName="opacity" values="0;1" begin="1.20s" dur=".35s" fill="freeze" />
-      <circle cx="5" cy="7" r="4.5" fill="#3178c6" />
-      <text x="18" y="12" class="language-label">TypeScript</text>
-      <text x="18" y="12" dx="70" class="language-percent">22.67%</text>
+      <circle cx="5" cy="7" r="4.5" fill="#dea584" />
+      <text x="18" y="12" class="language-label">Rust</text>
+      <text x="18" y="12" dx="44" class="language-percent">46.75%</text>
     </g>
     <g transform="translate(160 104)" opacity="0">
       <animate attributeName="opacity" values="0;1" begin="1.28s" dur=".35s" fill="freeze" />
-      <circle cx="5" cy="7" r="4.5" fill="#000080" />
-      <text x="18" y="12" class="language-label">Lua</text>
-      <text x="18" y="12" dx="44" class="language-percent">21.85%</text>
+      <circle cx="5" cy="7" r="4.5" fill="#2ea043" />
+      <text x="18" y="12" class="language-label">HLSL</text>
+      <text x="18" y="12" dx="44" class="language-percent">41.68%</text>
     </g>
     <g transform="translate(296 104)" opacity="0">
       <animate attributeName="opacity" values="0;1" begin="1.36s" dur=".35s" fill="freeze" />
-      <circle cx="5" cy="7" r="4.5" fill="#3572A5" />
-      <text x="18" y="12" class="language-label">Python</text>
-      <text x="18" y="12" dx="44" class="language-percent">19.76%</text>
+      <circle cx="5" cy="7" r="4.5" fill="#3178c6" />
+      <text x="18" y="12" class="language-label">TypeScript</text>
+      <text x="18" y="12" dx="70" class="language-percent">5.45%</text>
     </g>
     <g transform="translate(24 132)" opacity="0">
       <animate attributeName="opacity" values="0;1" begin="1.44s" dur=".35s" fill="freeze" />
-      <circle cx="5" cy="7" r="4.5" fill="#f1e05a" />
-      <text x="18" y="12" class="language-label">JavaScript</text>
-      <text x="18" y="12" dx="70" class="language-percent">10.39%</text>
+      <circle cx="5" cy="7" r="4.5" fill="#3572A5" />
+      <text x="18" y="12" class="language-label">Python</text>
+      <text x="18" y="12" dx="44" class="language-percent">1.23%</text>
     </g>
     <g transform="translate(160 132)" opacity="0">
       <animate attributeName="opacity" values="0;1" begin="1.52s" dur=".35s" fill="freeze" />
-      <circle cx="5" cy="7" r="4.5" fill="#e34c26" />
-      <text x="18" y="12" class="language-label">HTML</text>
-      <text x="18" y="12" dx="44" class="language-percent">6.48%</text>
+      <circle cx="5" cy="7" r="4.5" fill="#f1e05a" />
+      <text x="18" y="12" class="language-label">JavaScript</text>
+      <text x="18" y="12" dx="70" class="language-percent">1.17%</text>
     </g>
     <g transform="translate(296 132)" opacity="0">
       <animate attributeName="opacity" values="0;1" begin="1.60s" dur=".35s" fill="freeze" />
-      <circle cx="5" cy="7" r="4.5" fill="#663399" />
-      <text x="18" y="12" class="language-label">CSS</text>
-      <text x="18" y="12" dx="44" class="language-percent">5.83%</text>
+      <circle cx="5" cy="7" r="4.5" fill="#000080" />
+      <text x="18" y="12" class="language-label">Lua</text>
+      <text x="18" y="12" dx="44" class="language-percent">1.06%</text>
     </g>
     <g transform="translate(24 160)" opacity="0">
       <animate attributeName="opacity" values="0;1" begin="1.68s" dur=".35s" fill="freeze" />
-      <circle cx="5" cy="7" r="4.5" fill="#4F5D95" />
-      <text x="18" y="12" class="language-label">PHP</text>
-      <text x="18" y="12" dx="44" class="language-percent">5.43%</text>
+      <circle cx="5" cy="7" r="4.5" fill="#f34b7d" />
+      <text x="18" y="12" class="language-label">C++</text>
+      <text x="18" y="12" dx="44" class="language-percent">1.04%</text>
     </g>
     <g transform="translate(160 160)" opacity="0">
       <animate attributeName="opacity" values="0;1" begin="1.76s" dur=".35s" fill="freeze" />
-      <circle cx="5" cy="7" r="4.5" fill="#00ADD8" />
-      <text x="18" y="12" class="language-label">Go</text>
-      <text x="18" y="12" dx="44" class="language-percent">2.53%</text>
+      <circle cx="5" cy="7" r="4.5" fill="#663399" />
+      <text x="18" y="12" class="language-label">CSS</text>
+      <text x="18" y="12" dx="44" class="language-percent">0.42%</text>
     </g>
     <g transform="translate(296 160)" opacity="0">
       <animate attributeName="opacity" values="0;1" begin="1.84s" dur=".35s" fill="freeze" />
-      <circle cx="5" cy="7" r="4.5" fill="#dea584" />
-      <text x="18" y="12" class="language-label">Rust</text>
-      <text x="18" y="12" dx="44" class="language-percent">1.93%</text>
+      <circle cx="5" cy="7" r="4.5" fill="#e34c26" />
+      <text x="18" y="12" class="language-label">HTML</text>
+      <text x="18" y="12" dx="44" class="language-percent">0.31%</text>
     </g>
     <g transform="translate(24 188)" opacity="0">
       <animate attributeName="opacity" values="0;1" begin="1.92s" dur=".35s" fill="freeze" />
       <circle cx="5" cy="7" r="4.5" fill="#012456" />
       <text x="18" y="12" class="language-label">PowerShell</text>
-      <text x="18" y="12" dx="70" class="language-percent">1.26%</text>
+      <text x="18" y="12" dx="70" class="language-percent">0.30%</text>
     </g>
     <g transform="translate(160 188)" opacity="0">
       <animate attributeName="opacity" values="0;1" begin="2.00s" dur=".35s" fill="freeze" />
-      <circle cx="5" cy="7" r="4.5" fill="#A97BFF" />
-      <text x="18" y="12" class="language-label">Kotlin</text>
-      <text x="18" y="12" dx="44" class="language-percent">0.71%</text>
+      <circle cx="5" cy="7" r="4.5" fill="#4F5D95" />
+      <text x="18" y="12" class="language-label">PHP</text>
+      <text x="18" y="12" dx="44" class="language-percent">0.26%</text>
     </g>
     <g transform="translate(296 188)" opacity="0">
       <animate attributeName="opacity" values="0;1" begin="2.08s" dur=".35s" fill="freeze" />
-      <circle cx="5" cy="7" r="4.5" fill="#238636" />
-      <text x="18" y="12" class="language-label">Swift</text>
-      <text x="18" y="12" dx="44" class="language-percent">0.70%</text>
+      <circle cx="5" cy="7" r="4.5" fill="#00ADD8" />
+      <text x="18" y="12" class="language-label">Go</text>
+      <text x="18" y="12" dx="44" class="language-percent">0.12%</text>
     </g>
 
   </g>
-  <!-- cache-bust: 52705232136-1-a78aa9bd73da2630a258860f35237b50b19d6a7c -->
+  <!-- cache-bust: 52925825627-1-e1f707f20ca7e17962ecec6ee77b90be72f2d287 -->
 </svg>
